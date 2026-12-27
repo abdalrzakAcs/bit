@@ -142,7 +142,6 @@ window.BIT = {
    "id": "myexams",
    "category": "education",
    "status": "live",
-   "year": 2023,
    "name_ar": "ماي اكزامس",
    "name_en": "My Exams",
    "tagline_ar": "تعلّم بذكاء. تقدّم بثقة.",
@@ -170,23 +169,6 @@ window.BIT = {
     "web",
     "admin"
    ],
-   "stats": [
-    {
-     "value": "294",
-     "ar": "دورة على المنصة",
-     "en": "courses on the platform"
-    },
-    {
-     "value": "4",
-     "ar": "جامعات خاصة",
-     "en": "private universities"
-    },
-    {
-     "value": "4,669",
-     "ar": "تمريناً محلولاً",
-     "en": "solved exercises"
-    }
-   ],
    "video": {
     "src": "assets/projects/myexams/film.mp4",
     "poster": "assets/projects/myexams/film-poster.jpg"
@@ -202,68 +184,12 @@ window.BIT = {
      "en": "Download for Android",
      "url": "https://abdalrzakacs.github.io/myexams/MyExams.apk"
     }
-   ],
-   "gallery": [
-    {
-     "src": "assets/projects/myexams/s1-clean.webp",
-     "w": 675,
-     "h": 1500,
-     "ar": "شاشة الترحيب",
-     "en": "Welcome screen"
-    },
-    {
-     "src": "assets/projects/myexams/s2.webp",
-     "w": 675,
-     "h": 1500,
-     "ar": "منصة النشر للأساتذة",
-     "en": "Publisher platform"
-    },
-    {
-     "src": "assets/projects/myexams/s3.webp",
-     "w": 675,
-     "h": 1500,
-     "ar": "خطوات انضمام الناشر",
-     "en": "Publisher onboarding"
-    },
-    {
-     "src": "assets/projects/myexams/s4.webp",
-     "w": 1100,
-     "h": 1064,
-     "ar": "رفع ملف إلى المصنع",
-     "en": "Sending a file to the factory"
-    },
-    {
-     "src": "assets/projects/myexams/s5.webp",
-     "w": 1100,
-     "h": 1064,
-     "ar": "متابعة مهام المصنع",
-     "en": "Factory job tracking"
-    },
-    {
-     "src": "assets/projects/myexams/web.webp",
-     "w": 1440,
-     "h": 900,
-     "ar": "بوابة الدورات على الويب",
-     "en": "Course portal on the web"
-    },
-    {
-     "src": "assets/projects/myexams/webm.webp",
-     "w": 390,
-     "h": 844,
-     "ar": "البوابة على الموبايل",
-     "en": "Portal on mobile"
-    }
-   ],
-   "brand": {
-    "logo": "assets/brands/myexams/logo-white.webp",
-    "mark": "assets/brands/myexams/mark.webp"
-   }
+   ]
   },
   {
    "id": "mystore",
    "category": "commerce",
    "status": "live",
-   "year": 2026,
    "name_ar": "متجري",
    "name_en": "My Syrian Store",
    "tagline_ar": "بقالتك حتى باب البيت في اللاذقية.",
@@ -293,18 +219,6 @@ window.BIT = {
     "admin",
     "pos"
    ],
-   "stats": [
-    {
-     "value": "+1500",
-     "ar": "منتج في المتجر",
-     "en": "products in store"
-    },
-    {
-     "value": "3",
-     "ar": "واجهات للزبون: أندرويد وآيفون وويب",
-     "en": "customer apps: Android, iOS, web"
-    }
-   ],
    "video": {
     "src": "media/hero-mystore.mp4",
     "poster": "media/hero-mystore.jpg"
@@ -320,68 +234,12 @@ window.BIT = {
      "en": "App download page",
      "url": "https://www.mysyrianstore.com/download/"
     }
-   ],
-   "gallery": [
-    {
-     "src": "assets/projects/mystore/s1.webp",
-     "w": 700,
-     "h": 1244,
-     "ar": "كل بقالتك بتطبيق واحد",
-     "en": "Your whole grocery in one app"
-    },
-    {
-     "src": "assets/projects/mystore/s2.webp",
-     "w": 700,
-     "h": 1244,
-     "ar": "آلاف المنتجات بفئات مرتّبة",
-     "en": "Thousands of products, organised"
-    },
-    {
-     "src": "assets/projects/mystore/s3.webp",
-     "w": 700,
-     "h": 1244,
-     "ar": "تفاصيل المنتج",
-     "en": "Product details"
-    },
-    {
-     "src": "assets/projects/mystore/s4.webp",
-     "w": 700,
-     "h": 1244,
-     "ar": "السلة والكوبونات",
-     "en": "Cart and coupons"
-    },
-    {
-     "src": "assets/projects/mystore/web.webp",
-     "w": 1440,
-     "h": 900,
-     "ar": "المتجر على الويب",
-     "en": "The web store"
-    },
-    {
-     "src": "assets/projects/mystore/webm.webp",
-     "w": 390,
-     "h": 844,
-     "ar": "المتجر على الموبايل",
-     "en": "Web store on mobile"
-    },
-    {
-     "src": "assets/projects/mystore/s5.webp",
-     "w": 675,
-     "h": 1500,
-     "ar": "الصفحة الرئيسية للتطبيق",
-     "en": "App home screen"
-    }
-   ],
-   "brand": {
-    "logo": "assets/brands/mystore/logo.webp",
-    "mark": "assets/brands/mystore/mark.webp"
-   }
+   ]
   },
   {
    "id": "qalam",
    "category": "education",
    "status": "live",
-   "year": 2026,
    "name_ar": "قلم",
    "name_en": "Qalam",
    "tagline_ar": "منصة إدارة المدارس والمعاهد، تصل بالمدرسة إلى بيت كل طالب.",
@@ -410,23 +268,6 @@ window.BIT = {
     "pwa",
     "admin"
    ],
-   "stats": [
-    {
-     "value": "5",
-     "ar": "حالات حضور لكل حصة",
-     "en": "attendance states per lesson"
-    },
-    {
-     "value": "8",
-     "ar": "أدوار بصلاحيات مستقلة",
-     "en": "roles with separate permissions"
-    },
-    {
-     "value": "48",
-     "ar": "ساعة لتجهيز المدرسة على المنصة",
-     "en": "hours to get a school running"
-    }
-   ],
    "links": [
     {
      "ar": "زور موقع قلم",
@@ -438,61 +279,12 @@ window.BIT = {
      "en": "Download for Android",
      "url": "https://qalamsy.com/download/qalam.apk"
     }
-   ],
-   "gallery": [
-    {
-     "src": "assets/projects/qalam/web.webp",
-     "w": 1440,
-     "h": 900,
-     "ar": "الصفحة الرئيسية لقلم",
-     "en": "Qalam home page"
-    },
-    {
-     "src": "assets/projects/qalam/s1.webp",
-     "w": 1429,
-     "h": 1000,
-     "ar": "لوحة القيادة",
-     "en": "School dashboard"
-    },
-    {
-     "src": "assets/projects/qalam/s2.webp",
-     "w": 1429,
-     "h": 1000,
-     "ar": "تسجيل الحضور",
-     "en": "Taking attendance"
-    },
-    {
-     "src": "assets/projects/qalam/s3.webp",
-     "w": 1100,
-     "h": 1408,
-     "ar": "تطبيق ولي الأمر",
-     "en": "Parent app"
-    },
-    {
-     "src": "assets/projects/qalam/feature.webp",
-     "w": 1024,
-     "h": 500,
-     "ar": "متابعة الأبناء في المدرسة",
-     "en": "Following children at school"
-    },
-    {
-     "src": "assets/projects/qalam/webm.webp",
-     "w": 390,
-     "h": 844,
-     "ar": "موقع قلم على الموبايل",
-     "en": "Qalam site on mobile"
-    }
-   ],
-   "brand": {
-    "logo": "assets/brands/qalam/mark.webp",
-    "mark": "assets/brands/qalam/mark.webp"
-   }
+   ]
   },
   {
    "id": "osea",
    "category": "engineering",
    "status": "pilot",
-   "year": 2026,
    "name_ar": "المنصة الرقمية لنقابة المهندسين السوريين",
    "name_en": "Syrian Engineers Syndicate Digital Platform",
    "tagline_ar": "بوابة رسمية واحدة لمكتبة الأكواد واختبارات الاعتماد والشهادات الموثّقة.",
@@ -520,85 +312,12 @@ window.BIT = {
     "web",
     "admin"
    ],
-   "stats": [
-    {
-     "value": "25",
-     "ar": "إصداراً خلال نحو خمسة أسابيع",
-     "en": "releases in about five weeks"
-    },
-    {
-     "value": "+130",
-     "ar": "دالة خادم",
-     "en": "server functions"
-    },
-    {
-     "value": "+260",
-     "ar": "اختباراً آلياً",
-     "en": "automated tests"
-    }
-   ],
-   "links": [],
-   "gallery": [
-    {
-     "src": "assets/projects/osea/web.webp",
-     "w": 1366,
-     "h": 1229,
-     "ar": "الموقع العام للمنصة",
-     "en": "Public website"
-    },
-    {
-     "src": "assets/projects/osea/s1.webp",
-     "w": 1089,
-     "h": 1500,
-     "ar": "شاشة الافتتاح",
-     "en": "Splash screen"
-    },
-    {
-     "src": "assets/projects/osea/s2.webp",
-     "w": 1089,
-     "h": 1500,
-     "ar": "مكتبة الأكواد",
-     "en": "Codes library"
-    },
-    {
-     "src": "assets/projects/osea/s3.webp",
-     "w": 1089,
-     "h": 1500,
-     "ar": "الفيديوهات التدريبية",
-     "en": "Training videos"
-    },
-    {
-     "src": "assets/projects/osea/s4.webp",
-     "w": 1089,
-     "h": 1500,
-     "ar": "تقديم الامتحان",
-     "en": "Taking an exam"
-    },
-    {
-     "src": "assets/projects/osea/s5.webp",
-     "w": 1089,
-     "h": 1500,
-     "ar": "نتيجة الامتحان",
-     "en": "Exam result"
-    },
-    {
-     "src": "assets/projects/osea/s6.webp",
-     "w": 1089,
-     "h": 1500,
-     "ar": "التحقق من شهادة",
-     "en": "Certificate verification"
-    }
-   ],
-   "brand": {
-    "logo": "assets/brands/osea/emblem-gold.svg",
-    "mark": "assets/brands/osea/mark.webp"
-   }
+   "links": []
   },
   {
    "id": "engineer-guide",
    "category": "engineering",
    "status": "soon",
-   "year": 2026,
    "name_ar": "دليل المهندس السوري",
    "name_en": "Syrian Engineer’s Guide",
    "tagline_ar": "الكود العربي السوري للخرسانة المسلّحة في جيب كل مهندس.",
@@ -628,78 +347,12 @@ window.BIT = {
     "pwa",
     "admin"
    ],
-   "stats": [
-    {
-     "value": "14",
-     "ar": "باباً",
-     "en": "chapters"
-    },
-    {
-     "value": "414",
-     "ar": "مادة",
-     "en": "articles"
-    },
-    {
-     "value": "27",
-     "ar": "أداة حسابية",
-     "en": "calculators"
-    }
-   ],
-   "links": [],
-   "gallery": [
-    {
-     "src": "assets/projects/engineer-guide/s1.webp",
-     "w": 700,
-     "h": 1244,
-     "ar": "الرئيسية",
-     "en": "Home"
-    },
-    {
-     "src": "assets/projects/engineer-guide/s2.webp",
-     "w": 700,
-     "h": 1244,
-     "ar": "أدوات الحساب",
-     "en": "Calculators"
-    },
-    {
-     "src": "assets/projects/engineer-guide/s3.webp",
-     "w": 700,
-     "h": 1244,
-     "ar": "تسليح مقطع",
-     "en": "Section reinforcement"
-    },
-    {
-     "src": "assets/projects/engineer-guide/s4.webp",
-     "w": 700,
-     "h": 1244,
-     "ar": "معجم المصطلحات",
-     "en": "Glossary"
-    },
-    {
-     "src": "assets/projects/engineer-guide/s5.webp",
-     "w": 700,
-     "h": 1244,
-     "ar": "الخرائط الذهنية",
-     "en": "Mind maps"
-    },
-    {
-     "src": "assets/projects/engineer-guide/s6.webp",
-     "w": 700,
-     "h": 1244,
-     "ar": "بنك الأسئلة",
-     "en": "Question bank"
-    }
-   ],
-   "brand": {
-    "logo": "assets/brands/engineer-guide/app_icon_1024.svg",
-    "mark": "assets/brands/engineer-guide/app_icon_1024.svg"
-   }
+   "links": []
   },
   {
    "id": "cafe-system",
    "category": "hospitality",
    "status": "live",
-   "year": 2026,
    "name_ar": "منظومة إدارة المقاهي والمطاعم",
    "name_en": "Café & Restaurant Management System",
    "tagline_ar": "من مسح رمز الطاولة حتى إغلاق الصندوق، منظومة واحدة تدير المقهى كاملاً، حتى دون إنترنت.",
@@ -731,86 +384,18 @@ window.BIT = {
     "admin",
     "windows"
    ],
-   "stats": [
-    {
-     "value": "5",
-     "ar": "شاشات مترابطة: منيو ومطبخ وغرسون وكاشير وإدارة",
-     "en": "connected screens: menu, kitchen, waiter, cashier, admin"
-    },
-    {
-     "value": "1",
-     "ar": "ترخيص لكل فرع، بلا رسوم لكل مستخدم",
-     "en": "licence per branch, no per-user fees"
-    }
-   ],
    "links": [
     {
      "ar": "شاهد المنيو المباشر",
      "en": "See the live menu",
      "url": "https://olabi.onrender.com/"
     }
-   ],
-   "gallery": [
-    {
-     "src": "assets/projects/cafe-system/s1.webp",
-     "w": 693,
-     "h": 1500,
-     "ar": "المنيو على موبايل الزبون",
-     "en": "Menu on the guest’s phone"
-    },
-    {
-     "src": "assets/projects/cafe-system/webm.webp",
-     "w": 390,
-     "h": 844,
-     "ar": "المنيو المباشر على الموبايل",
-     "en": "Live menu on mobile"
-    },
-    {
-     "src": "assets/projects/cafe-system/cover.webp",
-     "w": 1440,
-     "h": 900,
-     "ar": "المنيو على الكمبيوتر",
-     "en": "Menu on desktop"
-    },
-    {
-     "src": "assets/projects/cafe-system/s2.webp",
-     "w": 1600,
-     "h": 900,
-     "ar": "شاشة التحضير في المطبخ",
-     "en": "Kitchen display"
-    },
-    {
-     "src": "assets/projects/cafe-system/s3.webp",
-     "w": 1180,
-     "h": 820,
-     "ar": "شاشة الغرسون",
-     "en": "Waiter floor plan"
-    },
-    {
-     "src": "assets/projects/cafe-system/s4.webp",
-     "w": 1440,
-     "h": 900,
-     "ar": "لوحة «جاهز للاستلام»",
-     "en": "Ready-for-pickup board"
-    },
-    {
-     "src": "assets/projects/cafe-system/s5.webp",
-     "w": 1439,
-     "h": 1000,
-     "ar": "واجهة الكاشير",
-     "en": "Cashier screen"
-    }
-   ],
-   "brand": {
-    "logo": "assets/brands/olabi/seal.webp",
-    "mark": "assets/brands/olabi/seal.webp"
-   }
+   ]
   },
   {
    "id": "olabi-points",
    "category": "hospitality",
    "status": "live",
-   "year": 2026,
    "name_ar": "نقاط العلبي",
    "name_en": "Olabi Points",
    "tagline_ar": "نقطة مع كل شراء، تُستبدل بمشروب أو كيس بن أو هدية.",
@@ -840,65 +425,18 @@ window.BIT = {
     "android",
     "admin"
    ],
-   "stats": [
-    {
-     "value": "3",
-     "ar": "مستويات عضوية",
-     "en": "membership tiers"
-    },
-    {
-     "value": "4",
-     "ar": "تطبيقات من نظام واحد",
-     "en": "apps on one system"
-    }
-   ],
    "links": [
     {
      "ar": "زور بطاقة النقاط",
      "en": "Open the loyalty card",
      "url": "https://olabi-points.onrender.com/"
     }
-   ],
-   "gallery": [
-    {
-     "src": "assets/projects/olabi-points/s1.webp",
-     "w": 692,
-     "h": 1500,
-     "ar": "صفحة نقاط العلبي",
-     "en": "Olabi Points landing"
-    },
-    {
-     "src": "assets/projects/olabi-points/s2.webp",
-     "w": 675,
-     "h": 1500,
-     "ar": "التعريف داخل التطبيق",
-     "en": "In-app onboarding"
-    },
-    {
-     "src": "assets/projects/olabi-points/webm.webp",
-     "w": 390,
-     "h": 844,
-     "ar": "كيف تُجمع النقاط",
-     "en": "How points work"
-    },
-    {
-     "src": "assets/projects/olabi-points/poster.webp",
-     "w": 1414,
-     "h": 1000,
-     "ar": "ملصق التسجيل في الفرع",
-     "en": "In-store sign-up poster"
-    }
-   ],
-   "brand": {
-    "logo": "assets/brands/olabi/seal.webp",
-    "mark": "assets/brands/olabi/seal.webp"
-   }
+   ]
   },
   {
    "id": "dental",
    "category": "health",
    "status": "product",
-   "year": 2026,
    "name_ar": "نظام إدارة عيادات الأسنان",
    "name_en": "Dental Clinic Management System",
    "tagline_ar": "العيادة كاملة في نظام واحد: مواعيد ومرضى وفواتير ووصفات وتقارير.",
@@ -928,52 +466,12 @@ window.BIT = {
     "pwa",
     "admin"
    ],
-   "stats": [
-    {
-     "value": "10",
-     "ar": "أنواع علاج في المواعيد",
-     "en": "treatment types"
-    },
-    {
-     "value": "4",
-     "ar": "أدوار مستخدمين",
-     "en": "user roles"
-    }
-   ],
-   "links": [],
-   "gallery": [
-    {
-     "src": "assets/projects/dental/cover.webp",
-     "w": 1600,
-     "h": 833,
-     "ar": "هوية «فخامة»",
-     "en": "“Luxury” style"
-    },
-    {
-     "src": "assets/projects/dental/s1.webp",
-     "w": 1600,
-     "h": 833,
-     "ar": "هوية «كلاسيك»",
-     "en": "“Classic” style"
-    },
-    {
-     "src": "assets/projects/dental/s2.webp",
-     "w": 1600,
-     "h": 890,
-     "ar": "هوية «زمرّدي»",
-     "en": "“Emerald” style"
-    }
-   ],
-   "brand": {
-    "logo": "assets/brands/dental/icon.svg",
-    "mark": "assets/brands/dental/icon.svg"
-   }
+   "links": []
   },
   {
    "id": "masri",
    "category": "web",
    "status": "live",
-   "year": 2026,
    "name_ar": "شركة مصري للتجارة والصناعة",
    "name_en": "Masri Trading & Industry",
    "tagline_ar": "هوية رقمية عصرية لعلامة صناعية سورية منذ 1960.",
@@ -995,51 +493,18 @@ window.BIT = {
    "platforms": [
     "web"
    ],
-   "stats": [
-    {
-     "value": "6",
-     "ar": "صفحات",
-     "en": "pages"
-    },
-    {
-     "value": "3",
-     "ar": "لغات",
-     "en": "languages"
-    }
-   ],
    "links": [
     {
      "ar": "زور الموقع",
      "en": "Visit the website",
      "url": "https://abdalrzakacs.github.io/masriproject/"
     }
-   ],
-   "gallery": [
-    {
-     "src": "assets/projects/masri/cover.webp",
-     "w": 1440,
-     "h": 900,
-     "ar": "الصفحة الرئيسية",
-     "en": "Home page"
-    },
-    {
-     "src": "assets/projects/masri/s1.webp",
-     "w": 390,
-     "h": 844,
-     "ar": "على الموبايل",
-     "en": "On mobile"
-    }
-   ],
-   "brand": {
-    "logo": "assets/brands/masri/badge.svg",
-    "mark": "assets/brands/masri/badge.svg"
-   }
+   ]
   },
   {
    "id": "kolb",
    "category": "education",
    "status": "live",
-   "year": 2026,
    "name_ar": "اختبار كولب لأنماط التعلّم",
    "name_en": "Kolb Learning Style Test",
    "tagline_ar": "اكتشف نمط تعلّمك وفق نظرية ديفيد كولب بمسح رمز واحد.",
@@ -1062,37 +527,13 @@ window.BIT = {
     "web",
     "admin"
    ],
-   "stats": [
-    {
-     "value": "13",
-     "ar": "سؤالاً",
-     "en": "questions"
-    }
-   ],
    "links": [
     {
      "ar": "جرّب الاختبار",
      "en": "Try the test",
      "url": "https://abdalrzakacs.github.io/kolbapp/"
     }
-   ],
-   "gallery": [
-    {
-     "src": "assets/projects/kolb/cover.webp",
-     "w": 1440,
-     "h": 600,
-     "ar": "بداية الاختبار",
-     "en": "Test start"
-    },
-    {
-     "src": "assets/projects/kolb/s1.webp",
-     "w": 390,
-     "h": 600,
-     "ar": "على الموبايل",
-     "en": "On mobile"
-    }
-   ],
-   "brand": {}
+   ]
   }
  ]
 };
