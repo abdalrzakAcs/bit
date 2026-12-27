@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="الكود الرقمي">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E8741E"/>
+      <stop offset="1" stop-color="#C85A0E"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- خلفية متدرّجة تملأ الإطار -->
+  <rect width="1024" height="1024" rx="224" fill="url(#bg)"/>
+  <rect width="1024" height="1024" rx="224" fill="url(#sheen)"/>
+
+  <!-- الرمز الأبيض داخل هامش آمن ~15% (يبدأ ~154 وينتهي ~870) -->
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- مبنى/عمود إنشائي: السقف المثلث + الجسم + الباب -->
+    <path d="M276 720 H748 M334 720 V404 L512 280 L690 404 V720 M436 720 V612 H588 V720"
+          stroke-width="46"/>
+
+    <!-- أقواس الكود </> داخل واجهة المبنى (العنصر الرقمي) -->
+    <path d="M452 446 L408 502 L452 558 M572 446 L616 502 L572 558"
+          stroke-width="34"/>
+    <line x1="535" y1="430" x2="489" y2="574" stroke-width="34"/>
+
+    <!-- خط أساس/قاعدة الأرض -->
+    <line x1="250" y1="752" x2="774" y2="752" stroke-width="46"/>
+
+    <!-- عُقد دارة رقمية على القاعدة (بكسلات/عُقد) -->
+    <g fill="#ffffff" stroke="none">
+      <circle cx="318" cy="752" r="20"/>
+      <circle cx="512" cy="752" r="20"/>
+      <circle cx="706" cy="752" r="20"/>
+    </g>
+  </g>
+</svg>
